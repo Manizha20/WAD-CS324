@@ -25,7 +25,7 @@ Assignment3/
 | Roll No. | Name | Role (Leader / Member) | Vercel URL | GitHub URL |
 | --- | --- | --- | --- | --- |
 | 010 | Junaid Zia | Not specified | Pending deployment | Pending repository URL |
-| 057 | Manizha Qambary | Not specified | Pending deployment | Pending repository URL |
+| 057 | Manizha Qambary | Not specified |https://github.com/Manizha20/WAD-CS324/tree/main/Assignment3 | https://wad-cs324-ten.vercel.app/Assignment3/ |
 
 # Contributions
 
